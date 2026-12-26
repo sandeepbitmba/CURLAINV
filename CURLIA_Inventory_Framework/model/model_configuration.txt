@@ -1,0 +1,5 @@
+Two-Layer CURLIA-inspired MCDM framework
+Weighting: Equal, Entropy, CRITIC, Integrated
+Ranking: TOPSIS, VIKOR, WASPAS
+Aggregation: Mean rank
+Random seed: 42

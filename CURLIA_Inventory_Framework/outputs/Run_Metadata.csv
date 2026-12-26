@@ -1,0 +1,9 @@
+Parameter,Value
+Original transactions,541909
+Cleaned transactions,530104
+Inventory alternatives,80
+Criteria,6
+Weighting methods,"Equal, Entropy, CRITIC, Integrated"
+MCDM methods,"TOPSIS, VIKOR, WASPAS"
+Figures,5
+Main tables,5
